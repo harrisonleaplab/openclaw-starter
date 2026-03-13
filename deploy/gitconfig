@@ -1,0 +1,7 @@
+[user]
+	name = Your Agent Name
+	email = your-agent@example.com
+[init]
+	defaultBranch = main
+[url "git@github.com:"]
+	insteadOf = https://github.com/

@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars and fill in values
+hcloud_token        = "your-hetzner-api-token"
+ssh_public_key_path = "~/.ssh/openclaw_ed25519.pub"
+server_name         = "openclaw"
